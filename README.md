@@ -10,4 +10,5 @@ $ cat /sys/user/profile.log
 [OPERATOR]   : zya2
 [ROLE]       : 無線 / 自宅鯖 / 自宅NOC / 改造 / 
 [LOCATION]   : 日本 (NODE_JP)
+[One word]   : よくわからんソフト作ってます
 --------------------------------------------------
