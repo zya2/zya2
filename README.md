@@ -22,8 +22,8 @@ $ cat /sys/user/profile.log
 |---|---|
 | [Kirihari](https://github.com/zya2/kirihari) | 映像編集ソフト |
 | [Kasane](https://github.com/zya2/kasane) | 2.5D映像編集ソフト |
-| [hires-player](https://github.com/zya2/sabaos) | web鯖特化OS |
-| [g3-town-explorer](https://github.com/zya2/tokios) | NTP鯖特化OS |
+| [SabaOS](https://github.com/zya2/sabaos) | web鯖特化OS |
+| [TokiOS](https://github.com/zya2/tokios) | NTP鯖特化OS |
 | [software-tbc](https://github.com/zya2/software-tbc) | Rust製ソフトウェアTBC（タイムベースコレクタ） |
 
 公開リポジトリは原則 MIT License です。
