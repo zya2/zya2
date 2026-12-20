@@ -10,7 +10,7 @@ $ cat /sys/user/profile.log
 [OPERATOR]   : zya2
 [ROLE]       : 無線 / 自宅鯖 / 自宅NOC / 改造 / 
 [LOCATION]   : 日本 (NODE_JP)
-[One word]   : ソフト、OS作ってます
+[One word]   : 映像編集ソフト、OS、解析ソフトを作ってます
 --------------------------------------------------
 ```
 
