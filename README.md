@@ -22,6 +22,7 @@ $ cat /sys/user/profile.log
 |---|---|
 | [Kirihari](https://github.com/zya2/kirihari) | 映像編集ソフト |
 | [Kasane](https://github.com/zya2/kasane) | 2.5D映像編集ソフト |
+| [YadoOS](https://github.com/zya2/yadoos) | 仮想化OS |
 | [SabaOS](https://github.com/zya2/sabaos) | web鯖特化OS |
 | [TokiOS](https://github.com/zya2/tokios) | NTP鯖特化OS |
 | [software-tbc](https://github.com/zya2/software-tbc) | Rust製ソフトウェアTBC（タイムベースコレクタ） |
